@@ -12,6 +12,8 @@ Repo-ul oficial pentru laboratoarele/lucrările practice de **Sisteme de Recoman
 | **Lab 02** | Sistem de recomandare cu Recombee - înregistrare proprietăți | [🇷🇴 Read](lab02/ro/) | 🇬🇧 TBA |
 | **Lab 03** | Sistem de recomandare cu Recombee - trimitere items | [🇷🇴 Read](lab03/ro/) | 🇬🇧 TBA |
 | **Lab 04** | Dezvoltarea unei ontologii în WebProtégé | [🇷🇴 Read](lab04/ro/) | 🇬🇧 TBA |
+| **Lab 05** | Recomandări content-based folosind cosine similarity | 🇷🇴 TBA | 🇬🇧 TBA |
+| **Lab 06** | Sistem de recomandare cu Recombee - interacțiuni și recomandări | [🇷🇴 Read](lab06/ro/) | 🇬🇧 TBA |
 
 ## 🛠️ Instalare rapidă
 ```bash
