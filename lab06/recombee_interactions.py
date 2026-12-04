@@ -1,6 +1,6 @@
 import random
 import pandas as pd
-from recombee_api_client.api_client import RecombeeClient
+from recombee_api_client.api_client import RecombeeClient, Region
 from recombee_api_client.api_requests import (
     AddDetailView,
     Batch,
@@ -9,15 +9,15 @@ from recombee_api_client.api_requests import (
 from recombee_api_client.exceptions import APIException
 
 # Configurare credentiale Recombee
-DB_NAME = 'numele_bazei_tale_de_date'
-PRIVATE_TOKEN = 'tokenul_tau_privat'
-REGION = 'eu-west'
+DB_NAME = 'upb-robert-lab-dev'
+PRIVATE_TOKEN = 'Ny6DYSgpJmYnS2GY1FQjEcvlDK8KgVVosC6Yab6OJQT4MdhtEK5lZzYBITniMien'
+REGION = Region.EU_WEST
 
 client = RecombeeClient(DB_NAME, PRIVATE_TOKEN, region=REGION)
 
 # Configurare dataset CSV (pentru a extrage ID-uri valide de item-uri)
-PATH_DATASET = 'dataset_ales.csv'
-COLOANA_ID = 'nume_coloana_id'  # Aceeasi coloana ID folosita la Lab 03
+PATH_DATASET = '../netflix_titles.csv'
+COLOANA_ID = 'show_id'  # Aceeasi coloana ID folosita la Lab 03
 
 # Configurare generator utilizatori si interactiuni
 NUMAR_UTILIZATORI = 20
